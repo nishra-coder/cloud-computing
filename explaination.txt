@@ -1,0 +1,19 @@
+Lab 1: Creating an IAM Group and User
+I created an IAM group called data-engineers-admin and added my IAM user, nishra-admin, to it. I understood that a group helps manage permissions for users who need similar access. I was able to see my user listed in the group.
+Lab 2: Signing In and Enabling MFA
+I signed in using my IAM user instead of the root account and set up MFA. I used a passkey and verified it with my iPhone. I understood that MFA adds another step to sign-in and helps protect my account. I was able to sign in and verify my identity using my phone.
+Lab 3: Creating an AWS Access Key
+I created an access key for my IAM user so I could connect the AWS CLI to my account. The key has an access key ID and a secret access key. I learned that the secret key should be kept private and must not be uploaded to GitHub. I saved the key safely and used it to configure the CLI.
+Lab 4: Installing and Configuring the AWS CLI
+I installed the AWS CLI on my Windows computer. At first, I could not download the installer, so I checked the security warning and selected the option to download it anyway. I checked the installation with aws --version, then configured the CLI with my IAM user’s access keys. I set the region to ap-south-1 and the output format to json.
+Lab 5: Running AWS CLI Commands
+I ran the five commands from the lab: aws --version, aws sts get-caller-identity, aws configure list, aws iam list-groups-for-user --user-name nishra-admin, and aws s3 ls. The results confirmed that the CLI was installed, I was signed in as nishra-admin, my user was in the data-engineers-admin group, and the region was ap-south-1. The S3 command showed no output because I had not created any buckets. I saved the outputs in week02-commands.txt and masked the AWS account ID.
+Lab 6: Converting CSV Data to JSON and Parquet
+I used a Python virtual environment called venv so the libraries for this lab stayed with the project. I installed the required libraries using pip install -r requirements.txt. Then I ran make_data.py to create sales.csv with 100000 sample orders and ran convert.py to create sales.json and sales.parquet.
+sales.csv
+1827 KB
+sales.json
+4757 KB
+sales.parquet
+795 KB
+The JSON file is bigger because it repeats the column names for every order. The CSV file stores the data in a simple table, so it takes less space than JSON. Parquet is the smallest because it stores the data in a compact format. I would use Parquet for analytics because it takes less storage and works well with data columns. I was able to create and check all three files successfully.

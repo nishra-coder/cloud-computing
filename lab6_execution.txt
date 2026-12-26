@@ -1,0 +1,74 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Nishra Doshi>cd downloads
+
+C:\Users\Nishra Doshi\Downloads>cd week2
+The system cannot find the path specified.
+
+C:\Users\Nishra Doshi\Downloads>cd week02
+
+C:\Users\Nishra Doshi\Downloads\week02>cd week02
+
+C:\Users\Nishra Doshi\Downloads\week02\week02>dir
+ Volume in drive C is Windows
+ Volume Serial Number is BAE4-F5CA
+
+ Directory of C:\Users\Nishra Doshi\Downloads\week02\week02
+
+24-12-2026  06:48 PM    <DIR>          .
+24-12-2026  06:40 PM    <DIR>          ..
+19-12-2026  01:29 PM               274 .gitignore
+19-12-2026  01:29 PM               427 convert.py
+19-12-2026  01:29 PM               399 make_data.py
+19-12-2026  01:29 PM               678 README.md
+19-12-2026  01:29 PM               101 requirements.txt
+24-12-2026  06:45 PM             1,115 Week02-commands.txt
+               6 File(s)          2,994 bytes
+               2 Dir(s)  40,160,374,784 bytes free
+
+C:\Users\Nishra Doshi\Downloads\week02\week02>code .
+
+C:\Users\Nishra Doshi\Downloads\week02\week02>python -mvenv -venv
+usage: venv [-h] [--system-site-packages] [--symlinks | --copies] [--clear] [--upgrade] [--without-pip]
+            [--prompt PROMPT] [--upgrade-deps] [--without-scm-ignore-files]
+            ENV_DIR [ENV_DIR ...]
+venv: error: the following arguments are required: ENV_DIR
+
+C:\Users\Nishra Doshi\Downloads\week02\week02>python -m venv venv
+
+C:\Users\Nishra Doshi\Downloads\week02\week02>venv\Scripts\activate
+
+(venv) C:\Users\Nishra Doshi\Downloads\week02\week02>pip install -r requirements.txt
+Collecting pandas (from -r requirements.txt (line 3))
+  Downloading pandas-3.1.2-cp313-cp313-win_amd64.whl.metadata (16 kB)
+Collecting pyarrow (from -r requirements.txt (line 4))
+  Downloading pyarrow-27.0.0-cp313-cp313-win_amd64.whl.metadata (3.0 kB)
+Collecting numpy>=2.0.2 (from pandas->-r requirements.txt (line 3))
+  Downloading numpy-2.5.5-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting python-dateutil>=2.9.0 (from pandas->-r requirements.txt (line 3))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from pandas->-r requirements.txt (line 3))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading pandas-3.1.2-cp313-cp313-win_amd64.whl (10.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.7/10.7 MB 3.9 MB/s eta 0:00:00
+Downloading pyarrow-27.0.0-cp313-cp313-win_amd64.whl (30.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 30.0/30.0 MB 3.9 MB/s eta 0:00:00
+Downloading numpy-2.5.5-cp313-cp313-win_amd64.whl (12.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.6/12.6 MB 3.9 MB/s eta 0:00:00
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, pyarrow, numpy, python-dateutil, pandas
+Successfully installed numpy-2.5.5 pandas-3.1.2 pyarrow-27.0.0 python-dateutil-4.0.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 24.3.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\Nishra Doshi\Downloads\week02\week02>python make_data.py
+
+(venv) C:\Users\Nishra Doshi\Downloads\week02\week02>python convert.py
+sales.csv 1827 KB
+sales.json 4757 KB
+sales.parquet 795 KB
+
+(venv) C:\Users\Nishra Doshi\Downloads\week02\week02>

@@ -1,0 +1,8 @@
+# Week 2: start your GitHub repository with this file.
+# It stops secret files and big data files being uploaded.
+# Access key files and AWS settings: never upload these.
+*accessKeys*.csv
+.aws/
+.venv
+# Data files made by the labs. Upload code, not data.
+venv/

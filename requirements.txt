@@ -1,0 +1,4 @@
+# Week 2: Python libraries for Lab 6.
+# Install with: pip install -r requirements.txt
+pandas
+pyarrow

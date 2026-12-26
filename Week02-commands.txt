@@ -1,0 +1,34 @@
+Commands and output:
+C:\Users\Nishra Doshi>aws --version
+aws-cli/2.44.8 Python/3.14.10 Windows/11 exe/AMD64
+
+C:\Users\Nishra Doshi>aws sts get-caller-identity
+{
+    "UserId": "xxxxxxxx",
+    "Account": "xxxxxxxxxxxx",
+    "Arn": "arn:aws:iam::xxxxxxxx:user/nishra-admin"
+}
+
+C:\Users\Nishra Doshi>aws iam list-groups-for-user --user-name nishra-admin
+{
+    "Groups": [
+        {
+            "Path": "/",
+            "GroupName": "data-engineers-admin",
+            "GroupId": "AGPA57Q2D3DF5PM3BC44C",
+            "Arn": "arn:aws:iam::xxxxxxxxxxxx:group/data-engineers-admin",
+            "CreateDate": "2026-12-20T03:49:59+00:00"
+        }
+    ]
+}
+
+C:\Users\Nishra Doshi>aws configure list
+NAME       : VALUE                    : TYPE             : LOCATION
+profile    : <not set>                : None             : None
+access_key : ****************OUYD     : shared-credentials-file :
+secret_key : ****************Gmm+     : shared-credentials-file :
+region     : ap-south-1               : config-file      : ~/.aws/config
+
+C:\Users\Nishra Doshi>aws s3 ls
+
+C:\Users\Nishra Doshi>
