@@ -1,0 +1,17 @@
+Week 3 learning reflection:
+31 December 2026
+Nishra Doshi
+Lab 1: Creating the Data
+I made cities.csv with four cities and their state, region, latitude and longitude. I also ran make_raw.py to create sales_raw.csv with 1000 orders. The sales file had some issues added on purpose, like repeated rows, missing amounts, invalid amounts and extra spaces in a city name. I understood that data often needs checking before we can use it.
+Lab 2: Getting Weather Data from an API
+I ran extract.py to get current weather for the four cities from the Open-Meteo API. The script used the latitude and longitude from cities.csv and saved the city names and temperatures in weather.json. I learned that an API can give us data from another service, and we can save that data in a file to use later.
+Lab 3: Profiling the Sales Data
+I ran profile.py to check sales_raw.csv. The report showed 1020 rows and 3 columns, 10 missing amounts and 20 duplicate rows. It also showed that chennai appeared 21 times with extra spaces and different capital letters. This helped me see what needed to be fixed before using the data.
+Lab 4: Cleaning and Joining the Data
+I ran the cleaning and joining part of transform.py. It removed duplicate rows, cleaned the city names, changed the amount column to numbers and removed rows with missing or invalid amounts. Then it joined the sales data with the city and weather files using the city name. After cleaning, it had 981 rows. I understood that cleaning makes the data more consistent, and joining brings related information into one file.
+Lab 5: Checking the Data and Grouping It
+I ran transform.py with checks for repeated order IDs, amounts outside the allowed range and cities that were not found. The checks passed, and the script showed the order count and total amount for each region. I also changed the amount limit to 1000 to test the check. It showed traceback AssertionError Bad amount, so I changed it back to 100000 and ran the script again. The final run worked and saved the result in sales_clean.csv.
+Self learning: Pandas is a Python library for working with data in tables. 
+A Series is like one column, and a DataFrame is like a full table. 
+Amazon S3 is an AWS service for storing files online. A bucket holds the files, and each stored file is called an object. For example, a CSV file can be uploaded to a bucket and downloaded when needed.
+Thank you

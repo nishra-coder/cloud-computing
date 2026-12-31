@@ -1,0 +1,982 @@
+order_id,city,amount,state,region,lat,lon,temp_c
+2,Kolkata,3709,West Bengal,East,22.57,88.36,22.4
+3,Delhi,2835,Delhi,North,28.61,77.21,17.7
+4,Mumbai,4443,Maharashtra,West,19.08,72.88,23.7
+5,Mumbai,728,Maharashtra,West,19.08,72.88,23.7
+6,Kolkata,4613,West Bengal,East,22.57,88.36,22.4
+7,Chennai,4266,Tamil Nadu,South,13.08,80.27,28.8
+8,Delhi,2567,Delhi,North,28.61,77.21,17.7
+9,Chennai,3693,Tamil Nadu,South,13.08,80.27,28.8
+10,Chennai,2649,Tamil Nadu,South,13.08,80.27,28.8
+11,Delhi,1416,Delhi,North,28.61,77.21,17.7
+12,Kolkata,4019,West Bengal,East,22.57,88.36,22.4
+13,Delhi,1305,Delhi,North,28.61,77.21,17.7
+14,Kolkata,1640,West Bengal,East,22.57,88.36,22.4
+15,Delhi,2644,Delhi,North,28.61,77.21,17.7
+16,Kolkata,4203,West Bengal,East,22.57,88.36,22.4
+17,Delhi,1981,Delhi,North,28.61,77.21,17.7
+18,Chennai,2521,Tamil Nadu,South,13.08,80.27,28.8
+19,Kolkata,304,West Bengal,East,22.57,88.36,22.4
+20,Mumbai,667,Maharashtra,West,19.08,72.88,23.7
+21,Delhi,374,Delhi,North,28.61,77.21,17.7
+22,Mumbai,453,Maharashtra,West,19.08,72.88,23.7
+23,Chennai,4355,Tamil Nadu,South,13.08,80.27,28.8
+24,Kolkata,4225,West Bengal,East,22.57,88.36,22.4
+25,Kolkata,4127,West Bengal,East,22.57,88.36,22.4
+26,Delhi,372,Delhi,North,28.61,77.21,17.7
+27,Mumbai,480,Maharashtra,West,19.08,72.88,23.7
+28,Kolkata,1474,West Bengal,East,22.57,88.36,22.4
+29,Delhi,2869,Delhi,North,28.61,77.21,17.7
+30,Mumbai,1737,Maharashtra,West,19.08,72.88,23.7
+31,Mumbai,2489,Maharashtra,West,19.08,72.88,23.7
+32,Chennai,947,Tamil Nadu,South,13.08,80.27,28.8
+33,Chennai,3680,Tamil Nadu,South,13.08,80.27,28.8
+34,Delhi,1638,Delhi,North,28.61,77.21,17.7
+35,Kolkata,426,West Bengal,East,22.57,88.36,22.4
+36,Chennai,3739,Tamil Nadu,South,13.08,80.27,28.8
+37,Kolkata,4523,West Bengal,East,22.57,88.36,22.4
+38,Kolkata,171,West Bengal,East,22.57,88.36,22.4
+39,Mumbai,2239,Maharashtra,West,19.08,72.88,23.7
+40,Delhi,4153,Delhi,North,28.61,77.21,17.7
+41,Chennai,3560,Tamil Nadu,South,13.08,80.27,28.8
+42,Kolkata,4297,West Bengal,East,22.57,88.36,22.4
+43,Delhi,2134,Delhi,North,28.61,77.21,17.7
+44,Mumbai,1924,Maharashtra,West,19.08,72.88,23.7
+45,Chennai,3574,Tamil Nadu,South,13.08,80.27,28.8
+46,Kolkata,852,West Bengal,East,22.57,88.36,22.4
+47,Mumbai,1273,Maharashtra,West,19.08,72.88,23.7
+48,Kolkata,3044,West Bengal,East,22.57,88.36,22.4
+49,Delhi,3375,Delhi,North,28.61,77.21,17.7
+50,Kolkata,686,West Bengal,East,22.57,88.36,22.4
+51,Chennai,2590,Tamil Nadu,South,13.08,80.27,28.8
+52,Chennai,1888,Tamil Nadu,South,13.08,80.27,28.8
+53,Mumbai,2558,Maharashtra,West,19.08,72.88,23.7
+54,Mumbai,4796,Maharashtra,West,19.08,72.88,23.7
+55,Mumbai,475,Maharashtra,West,19.08,72.88,23.7
+56,Chennai,4977,Tamil Nadu,South,13.08,80.27,28.8
+57,Delhi,2302,Delhi,North,28.61,77.21,17.7
+58,Chennai,3883,Tamil Nadu,South,13.08,80.27,28.8
+59,Delhi,2179,Delhi,North,28.61,77.21,17.7
+60,Delhi,1623,Delhi,North,28.61,77.21,17.7
+61,Kolkata,3875,West Bengal,East,22.57,88.36,22.4
+62,Delhi,3469,Delhi,North,28.61,77.21,17.7
+63,Mumbai,805,Maharashtra,West,19.08,72.88,23.7
+64,Kolkata,3556,West Bengal,East,22.57,88.36,22.4
+65,Mumbai,3790,Maharashtra,West,19.08,72.88,23.7
+66,Mumbai,2000,Maharashtra,West,19.08,72.88,23.7
+67,Kolkata,4635,West Bengal,East,22.57,88.36,22.4
+68,Mumbai,3240,Maharashtra,West,19.08,72.88,23.7
+69,Chennai,1734,Tamil Nadu,South,13.08,80.27,28.8
+70,Mumbai,152,Maharashtra,West,19.08,72.88,23.7
+71,Kolkata,3407,West Bengal,East,22.57,88.36,22.4
+72,Chennai,1124,Tamil Nadu,South,13.08,80.27,28.8
+73,Mumbai,3806,Maharashtra,West,19.08,72.88,23.7
+74,Chennai,2672,Tamil Nadu,South,13.08,80.27,28.8
+75,Delhi,2386,Delhi,North,28.61,77.21,17.7
+76,Mumbai,902,Maharashtra,West,19.08,72.88,23.7
+77,Mumbai,3586,Maharashtra,West,19.08,72.88,23.7
+78,Chennai,912,Tamil Nadu,South,13.08,80.27,28.8
+79,Delhi,2146,Delhi,North,28.61,77.21,17.7
+80,Delhi,4197,Delhi,North,28.61,77.21,17.7
+81,Kolkata,4609,West Bengal,East,22.57,88.36,22.4
+82,Mumbai,4946,Maharashtra,West,19.08,72.88,23.7
+83,Chennai,4794,Tamil Nadu,South,13.08,80.27,28.8
+84,Kolkata,2824,West Bengal,East,22.57,88.36,22.4
+85,Delhi,1082,Delhi,North,28.61,77.21,17.7
+86,Delhi,4211,Delhi,North,28.61,77.21,17.7
+87,Chennai,4027,Tamil Nadu,South,13.08,80.27,28.8
+88,Mumbai,4952,Maharashtra,West,19.08,72.88,23.7
+89,Kolkata,3289,West Bengal,East,22.57,88.36,22.4
+90,Kolkata,793,West Bengal,East,22.57,88.36,22.4
+91,Mumbai,2564,Maharashtra,West,19.08,72.88,23.7
+92,Kolkata,2296,West Bengal,East,22.57,88.36,22.4
+93,Kolkata,4230,West Bengal,East,22.57,88.36,22.4
+94,Mumbai,2023,Maharashtra,West,19.08,72.88,23.7
+95,Kolkata,1710,West Bengal,East,22.57,88.36,22.4
+96,Mumbai,492,Maharashtra,West,19.08,72.88,23.7
+97,Chennai,4193,Tamil Nadu,South,13.08,80.27,28.8
+99,Delhi,302,Delhi,North,28.61,77.21,17.7
+100,Chennai,2225,Tamil Nadu,South,13.08,80.27,28.8
+101,Chennai,2450,Tamil Nadu,South,13.08,80.27,28.8
+102,Chennai,2399,Tamil Nadu,South,13.08,80.27,28.8
+103,Kolkata,4602,West Bengal,East,22.57,88.36,22.4
+104,Chennai,838,Tamil Nadu,South,13.08,80.27,28.8
+105,Kolkata,1601,West Bengal,East,22.57,88.36,22.4
+106,Kolkata,986,West Bengal,East,22.57,88.36,22.4
+107,Kolkata,1296,West Bengal,East,22.57,88.36,22.4
+108,Delhi,4544,Delhi,North,28.61,77.21,17.7
+109,Mumbai,4709,Maharashtra,West,19.08,72.88,23.7
+110,Delhi,318,Delhi,North,28.61,77.21,17.7
+111,Mumbai,3197,Maharashtra,West,19.08,72.88,23.7
+112,Kolkata,1240,West Bengal,East,22.57,88.36,22.4
+113,Delhi,1043,Delhi,North,28.61,77.21,17.7
+114,Mumbai,1531,Maharashtra,West,19.08,72.88,23.7
+115,Delhi,1052,Delhi,North,28.61,77.21,17.7
+116,Delhi,2501,Delhi,North,28.61,77.21,17.7
+117,Chennai,4978,Tamil Nadu,South,13.08,80.27,28.8
+118,Chennai,2973,Tamil Nadu,South,13.08,80.27,28.8
+119,Chennai,3643,Tamil Nadu,South,13.08,80.27,28.8
+120,Chennai,2517,Tamil Nadu,South,13.08,80.27,28.8
+122,Delhi,512,Delhi,North,28.61,77.21,17.7
+123,Delhi,1417,Delhi,North,28.61,77.21,17.7
+124,Mumbai,1293,Maharashtra,West,19.08,72.88,23.7
+125,Kolkata,4218,West Bengal,East,22.57,88.36,22.4
+126,Delhi,4233,Delhi,North,28.61,77.21,17.7
+127,Chennai,4285,Tamil Nadu,South,13.08,80.27,28.8
+128,Kolkata,3224,West Bengal,East,22.57,88.36,22.4
+129,Delhi,2825,Delhi,North,28.61,77.21,17.7
+130,Delhi,3280,Delhi,North,28.61,77.21,17.7
+131,Delhi,2093,Delhi,North,28.61,77.21,17.7
+132,Delhi,3383,Delhi,North,28.61,77.21,17.7
+133,Chennai,3992,Tamil Nadu,South,13.08,80.27,28.8
+134,Delhi,3838,Delhi,North,28.61,77.21,17.7
+135,Kolkata,3107,West Bengal,East,22.57,88.36,22.4
+136,Mumbai,384,Maharashtra,West,19.08,72.88,23.7
+137,Delhi,3652,Delhi,North,28.61,77.21,17.7
+138,Chennai,1896,Tamil Nadu,South,13.08,80.27,28.8
+139,Mumbai,3743,Maharashtra,West,19.08,72.88,23.7
+140,Mumbai,2743,Maharashtra,West,19.08,72.88,23.7
+141,Kolkata,4417,West Bengal,East,22.57,88.36,22.4
+142,Chennai,1758,Tamil Nadu,South,13.08,80.27,28.8
+143,Mumbai,4663,Maharashtra,West,19.08,72.88,23.7
+144,Mumbai,4237,Maharashtra,West,19.08,72.88,23.7
+145,Kolkata,1722,West Bengal,East,22.57,88.36,22.4
+146,Kolkata,2464,West Bengal,East,22.57,88.36,22.4
+147,Chennai,2703,Tamil Nadu,South,13.08,80.27,28.8
+148,Chennai,3866,Tamil Nadu,South,13.08,80.27,28.8
+149,Kolkata,3476,West Bengal,East,22.57,88.36,22.4
+150,Chennai,4274,Tamil Nadu,South,13.08,80.27,28.8
+151,Chennai,1912,Tamil Nadu,South,13.08,80.27,28.8
+152,Mumbai,2573,Maharashtra,West,19.08,72.88,23.7
+153,Kolkata,2211,West Bengal,East,22.57,88.36,22.4
+154,Mumbai,4556,Maharashtra,West,19.08,72.88,23.7
+155,Mumbai,1594,Maharashtra,West,19.08,72.88,23.7
+156,Delhi,2976,Delhi,North,28.61,77.21,17.7
+157,Chennai,688,Tamil Nadu,South,13.08,80.27,28.8
+158,Delhi,4266,Delhi,North,28.61,77.21,17.7
+159,Delhi,1982,Delhi,North,28.61,77.21,17.7
+160,Kolkata,1768,West Bengal,East,22.57,88.36,22.4
+161,Kolkata,2956,West Bengal,East,22.57,88.36,22.4
+162,Delhi,2544,Delhi,North,28.61,77.21,17.7
+163,Mumbai,4255,Maharashtra,West,19.08,72.88,23.7
+164,Mumbai,2703,Maharashtra,West,19.08,72.88,23.7
+165,Mumbai,2633,Maharashtra,West,19.08,72.88,23.7
+166,Kolkata,614,West Bengal,East,22.57,88.36,22.4
+167,Mumbai,207,Maharashtra,West,19.08,72.88,23.7
+168,Chennai,2052,Tamil Nadu,South,13.08,80.27,28.8
+169,Mumbai,4991,Maharashtra,West,19.08,72.88,23.7
+170,Chennai,4594,Tamil Nadu,South,13.08,80.27,28.8
+171,Chennai,3182,Tamil Nadu,South,13.08,80.27,28.8
+172,Chennai,3191,Tamil Nadu,South,13.08,80.27,28.8
+173,Kolkata,2018,West Bengal,East,22.57,88.36,22.4
+174,Delhi,969,Delhi,North,28.61,77.21,17.7
+175,Delhi,141,Delhi,North,28.61,77.21,17.7
+176,Mumbai,1760,Maharashtra,West,19.08,72.88,23.7
+177,Delhi,1650,Delhi,North,28.61,77.21,17.7
+178,Chennai,1038,Tamil Nadu,South,13.08,80.27,28.8
+179,Kolkata,1369,West Bengal,East,22.57,88.36,22.4
+180,Delhi,221,Delhi,North,28.61,77.21,17.7
+181,Kolkata,3079,West Bengal,East,22.57,88.36,22.4
+182,Chennai,4644,Tamil Nadu,South,13.08,80.27,28.8
+183,Mumbai,3484,Maharashtra,West,19.08,72.88,23.7
+184,Delhi,2296,Delhi,North,28.61,77.21,17.7
+185,Mumbai,2159,Maharashtra,West,19.08,72.88,23.7
+186,Mumbai,1606,Maharashtra,West,19.08,72.88,23.7
+187,Chennai,797,Tamil Nadu,South,13.08,80.27,28.8
+188,Mumbai,3032,Maharashtra,West,19.08,72.88,23.7
+189,Chennai,2875,Tamil Nadu,South,13.08,80.27,28.8
+190,Mumbai,135,Maharashtra,West,19.08,72.88,23.7
+191,Delhi,2136,Delhi,North,28.61,77.21,17.7
+192,Delhi,1462,Delhi,North,28.61,77.21,17.7
+193,Delhi,934,Delhi,North,28.61,77.21,17.7
+194,Mumbai,3544,Maharashtra,West,19.08,72.88,23.7
+196,Chennai,3205,Tamil Nadu,South,13.08,80.27,28.8
+197,Mumbai,3596,Maharashtra,West,19.08,72.88,23.7
+198,Chennai,4910,Tamil Nadu,South,13.08,80.27,28.8
+199,Mumbai,4033,Maharashtra,West,19.08,72.88,23.7
+200,Kolkata,3139,West Bengal,East,22.57,88.36,22.4
+201,Chennai,4407,Tamil Nadu,South,13.08,80.27,28.8
+202,Kolkata,2439,West Bengal,East,22.57,88.36,22.4
+203,Mumbai,4925,Maharashtra,West,19.08,72.88,23.7
+204,Delhi,3831,Delhi,North,28.61,77.21,17.7
+205,Mumbai,3289,Maharashtra,West,19.08,72.88,23.7
+206,Mumbai,4526,Maharashtra,West,19.08,72.88,23.7
+207,Kolkata,2623,West Bengal,East,22.57,88.36,22.4
+208,Kolkata,3631,West Bengal,East,22.57,88.36,22.4
+209,Mumbai,1495,Maharashtra,West,19.08,72.88,23.7
+210,Kolkata,4819,West Bengal,East,22.57,88.36,22.4
+211,Mumbai,3154,Maharashtra,West,19.08,72.88,23.7
+212,Delhi,3931,Delhi,North,28.61,77.21,17.7
+213,Kolkata,2357,West Bengal,East,22.57,88.36,22.4
+214,Mumbai,4347,Maharashtra,West,19.08,72.88,23.7
+215,Delhi,463,Delhi,North,28.61,77.21,17.7
+216,Mumbai,659,Maharashtra,West,19.08,72.88,23.7
+217,Chennai,2584,Tamil Nadu,South,13.08,80.27,28.8
+218,Chennai,3688,Tamil Nadu,South,13.08,80.27,28.8
+219,Mumbai,4065,Maharashtra,West,19.08,72.88,23.7
+220,Kolkata,2256,West Bengal,East,22.57,88.36,22.4
+221,Chennai,3283,Tamil Nadu,South,13.08,80.27,28.8
+222,Mumbai,2810,Maharashtra,West,19.08,72.88,23.7
+223,Delhi,4811,Delhi,North,28.61,77.21,17.7
+224,Chennai,3305,Tamil Nadu,South,13.08,80.27,28.8
+225,Delhi,2142,Delhi,North,28.61,77.21,17.7
+226,Mumbai,4852,Maharashtra,West,19.08,72.88,23.7
+227,Kolkata,625,West Bengal,East,22.57,88.36,22.4
+228,Delhi,4924,Delhi,North,28.61,77.21,17.7
+229,Delhi,854,Delhi,North,28.61,77.21,17.7
+230,Chennai,1512,Tamil Nadu,South,13.08,80.27,28.8
+231,Mumbai,4125,Maharashtra,West,19.08,72.88,23.7
+232,Kolkata,3695,West Bengal,East,22.57,88.36,22.4
+233,Chennai,4854,Tamil Nadu,South,13.08,80.27,28.8
+234,Kolkata,3774,West Bengal,East,22.57,88.36,22.4
+235,Mumbai,3221,Maharashtra,West,19.08,72.88,23.7
+236,Delhi,1797,Delhi,North,28.61,77.21,17.7
+237,Delhi,123,Delhi,North,28.61,77.21,17.7
+238,Mumbai,706,Maharashtra,West,19.08,72.88,23.7
+239,Mumbai,1559,Maharashtra,West,19.08,72.88,23.7
+240,Delhi,300,Delhi,North,28.61,77.21,17.7
+242,Delhi,3908,Delhi,North,28.61,77.21,17.7
+243,Chennai,4819,Tamil Nadu,South,13.08,80.27,28.8
+244,Delhi,2499,Delhi,North,28.61,77.21,17.7
+245,Delhi,4387,Delhi,North,28.61,77.21,17.7
+246,Chennai,4929,Tamil Nadu,South,13.08,80.27,28.8
+247,Kolkata,4313,West Bengal,East,22.57,88.36,22.4
+248,Mumbai,2378,Maharashtra,West,19.08,72.88,23.7
+249,Kolkata,1693,West Bengal,East,22.57,88.36,22.4
+250,Chennai,4891,Tamil Nadu,South,13.08,80.27,28.8
+251,Chennai,1285,Tamil Nadu,South,13.08,80.27,28.8
+252,Mumbai,2116,Maharashtra,West,19.08,72.88,23.7
+253,Chennai,462,Tamil Nadu,South,13.08,80.27,28.8
+254,Mumbai,3989,Maharashtra,West,19.08,72.88,23.7
+255,Delhi,3284,Delhi,North,28.61,77.21,17.7
+256,Chennai,515,Tamil Nadu,South,13.08,80.27,28.8
+257,Delhi,1187,Delhi,North,28.61,77.21,17.7
+258,Chennai,2821,Tamil Nadu,South,13.08,80.27,28.8
+259,Chennai,2748,Tamil Nadu,South,13.08,80.27,28.8
+260,Delhi,4030,Delhi,North,28.61,77.21,17.7
+261,Kolkata,1403,West Bengal,East,22.57,88.36,22.4
+262,Chennai,4631,Tamil Nadu,South,13.08,80.27,28.8
+263,Mumbai,2277,Maharashtra,West,19.08,72.88,23.7
+264,Kolkata,4130,West Bengal,East,22.57,88.36,22.4
+265,Kolkata,1268,West Bengal,East,22.57,88.36,22.4
+266,Delhi,281,Delhi,North,28.61,77.21,17.7
+267,Mumbai,369,Maharashtra,West,19.08,72.88,23.7
+268,Mumbai,1926,Maharashtra,West,19.08,72.88,23.7
+269,Delhi,4770,Delhi,North,28.61,77.21,17.7
+270,Delhi,338,Delhi,North,28.61,77.21,17.7
+271,Mumbai,1907,Maharashtra,West,19.08,72.88,23.7
+272,Chennai,635,Tamil Nadu,South,13.08,80.27,28.8
+273,Chennai,4664,Tamil Nadu,South,13.08,80.27,28.8
+274,Kolkata,3408,West Bengal,East,22.57,88.36,22.4
+275,Mumbai,3837,Maharashtra,West,19.08,72.88,23.7
+276,Mumbai,3594,Maharashtra,West,19.08,72.88,23.7
+277,Mumbai,3319,Maharashtra,West,19.08,72.88,23.7
+278,Kolkata,3891,West Bengal,East,22.57,88.36,22.4
+279,Chennai,139,Tamil Nadu,South,13.08,80.27,28.8
+280,Chennai,4340,Tamil Nadu,South,13.08,80.27,28.8
+281,Mumbai,3725,Maharashtra,West,19.08,72.88,23.7
+282,Mumbai,3723,Maharashtra,West,19.08,72.88,23.7
+283,Delhi,2027,Delhi,North,28.61,77.21,17.7
+284,Mumbai,4024,Maharashtra,West,19.08,72.88,23.7
+285,Mumbai,1970,Maharashtra,West,19.08,72.88,23.7
+286,Kolkata,339,West Bengal,East,22.57,88.36,22.4
+287,Chennai,4548,Tamil Nadu,South,13.08,80.27,28.8
+288,Delhi,1249,Delhi,North,28.61,77.21,17.7
+289,Delhi,599,Delhi,North,28.61,77.21,17.7
+290,Mumbai,3147,Maharashtra,West,19.08,72.88,23.7
+291,Kolkata,1244,West Bengal,East,22.57,88.36,22.4
+293,Kolkata,2274,West Bengal,East,22.57,88.36,22.4
+294,Mumbai,122,Maharashtra,West,19.08,72.88,23.7
+295,Delhi,4763,Delhi,North,28.61,77.21,17.7
+296,Delhi,2621,Delhi,North,28.61,77.21,17.7
+297,Kolkata,1388,West Bengal,East,22.57,88.36,22.4
+298,Mumbai,3418,Maharashtra,West,19.08,72.88,23.7
+299,Mumbai,2699,Maharashtra,West,19.08,72.88,23.7
+300,Chennai,245,Tamil Nadu,South,13.08,80.27,28.8
+301,Chennai,3822,Tamil Nadu,South,13.08,80.27,28.8
+302,Kolkata,2066,West Bengal,East,22.57,88.36,22.4
+303,Chennai,3529,Tamil Nadu,South,13.08,80.27,28.8
+304,Kolkata,4488,West Bengal,East,22.57,88.36,22.4
+305,Delhi,3092,Delhi,North,28.61,77.21,17.7
+306,Chennai,3390,Tamil Nadu,South,13.08,80.27,28.8
+307,Mumbai,1347,Maharashtra,West,19.08,72.88,23.7
+308,Delhi,1264,Delhi,North,28.61,77.21,17.7
+309,Mumbai,2133,Maharashtra,West,19.08,72.88,23.7
+310,Chennai,4278,Tamil Nadu,South,13.08,80.27,28.8
+311,Delhi,2668,Delhi,North,28.61,77.21,17.7
+312,Delhi,1805,Delhi,North,28.61,77.21,17.7
+313,Chennai,3920,Tamil Nadu,South,13.08,80.27,28.8
+314,Mumbai,4281,Maharashtra,West,19.08,72.88,23.7
+315,Chennai,4522,Tamil Nadu,South,13.08,80.27,28.8
+316,Delhi,1564,Delhi,North,28.61,77.21,17.7
+317,Delhi,3577,Delhi,North,28.61,77.21,17.7
+318,Delhi,2992,Delhi,North,28.61,77.21,17.7
+319,Kolkata,2299,West Bengal,East,22.57,88.36,22.4
+320,Kolkata,2045,West Bengal,East,22.57,88.36,22.4
+321,Mumbai,661,Maharashtra,West,19.08,72.88,23.7
+322,Chennai,1446,Tamil Nadu,South,13.08,80.27,28.8
+323,Delhi,2793,Delhi,North,28.61,77.21,17.7
+324,Kolkata,4444,West Bengal,East,22.57,88.36,22.4
+325,Kolkata,4345,West Bengal,East,22.57,88.36,22.4
+326,Chennai,1019,Tamil Nadu,South,13.08,80.27,28.8
+327,Chennai,3428,Tamil Nadu,South,13.08,80.27,28.8
+328,Chennai,515,Tamil Nadu,South,13.08,80.27,28.8
+329,Chennai,3407,Tamil Nadu,South,13.08,80.27,28.8
+330,Delhi,1775,Delhi,North,28.61,77.21,17.7
+331,Delhi,2304,Delhi,North,28.61,77.21,17.7
+332,Mumbai,3616,Maharashtra,West,19.08,72.88,23.7
+333,Mumbai,2181,Maharashtra,West,19.08,72.88,23.7
+334,Kolkata,4056,West Bengal,East,22.57,88.36,22.4
+335,Mumbai,2714,Maharashtra,West,19.08,72.88,23.7
+336,Kolkata,4993,West Bengal,East,22.57,88.36,22.4
+337,Kolkata,3227,West Bengal,East,22.57,88.36,22.4
+338,Mumbai,1552,Maharashtra,West,19.08,72.88,23.7
+339,Chennai,3898,Tamil Nadu,South,13.08,80.27,28.8
+340,Kolkata,2098,West Bengal,East,22.57,88.36,22.4
+341,Delhi,2717,Delhi,North,28.61,77.21,17.7
+342,Mumbai,770,Maharashtra,West,19.08,72.88,23.7
+343,Delhi,684,Delhi,North,28.61,77.21,17.7
+344,Delhi,2916,Delhi,North,28.61,77.21,17.7
+345,Kolkata,1014,West Bengal,East,22.57,88.36,22.4
+346,Mumbai,4988,Maharashtra,West,19.08,72.88,23.7
+347,Kolkata,4292,West Bengal,East,22.57,88.36,22.4
+348,Kolkata,3534,West Bengal,East,22.57,88.36,22.4
+349,Chennai,3700,Tamil Nadu,South,13.08,80.27,28.8
+350,Chennai,3016,Tamil Nadu,South,13.08,80.27,28.8
+351,Chennai,395,Tamil Nadu,South,13.08,80.27,28.8
+352,Chennai,2022,Tamil Nadu,South,13.08,80.27,28.8
+353,Mumbai,2529,Maharashtra,West,19.08,72.88,23.7
+354,Mumbai,4584,Maharashtra,West,19.08,72.88,23.7
+355,Kolkata,1175,West Bengal,East,22.57,88.36,22.4
+356,Kolkata,2534,West Bengal,East,22.57,88.36,22.4
+357,Chennai,1785,Tamil Nadu,South,13.08,80.27,28.8
+358,Kolkata,758,West Bengal,East,22.57,88.36,22.4
+359,Chennai,604,Tamil Nadu,South,13.08,80.27,28.8
+360,Delhi,1890,Delhi,North,28.61,77.21,17.7
+362,Kolkata,429,West Bengal,East,22.57,88.36,22.4
+363,Chennai,1819,Tamil Nadu,South,13.08,80.27,28.8
+364,Kolkata,1089,West Bengal,East,22.57,88.36,22.4
+365,Chennai,2818,Tamil Nadu,South,13.08,80.27,28.8
+366,Delhi,186,Delhi,North,28.61,77.21,17.7
+367,Mumbai,1578,Maharashtra,West,19.08,72.88,23.7
+368,Mumbai,2321,Maharashtra,West,19.08,72.88,23.7
+369,Chennai,4819,Tamil Nadu,South,13.08,80.27,28.8
+370,Kolkata,3209,West Bengal,East,22.57,88.36,22.4
+371,Mumbai,4415,Maharashtra,West,19.08,72.88,23.7
+372,Delhi,1782,Delhi,North,28.61,77.21,17.7
+373,Mumbai,2303,Maharashtra,West,19.08,72.88,23.7
+374,Mumbai,2159,Maharashtra,West,19.08,72.88,23.7
+375,Kolkata,4448,West Bengal,East,22.57,88.36,22.4
+376,Chennai,4800,Tamil Nadu,South,13.08,80.27,28.8
+377,Delhi,4815,Delhi,North,28.61,77.21,17.7
+378,Delhi,3784,Delhi,North,28.61,77.21,17.7
+379,Mumbai,2565,Maharashtra,West,19.08,72.88,23.7
+380,Mumbai,2750,Maharashtra,West,19.08,72.88,23.7
+381,Chennai,4904,Tamil Nadu,South,13.08,80.27,28.8
+382,Kolkata,1494,West Bengal,East,22.57,88.36,22.4
+383,Kolkata,1798,West Bengal,East,22.57,88.36,22.4
+384,Chennai,4495,Tamil Nadu,South,13.08,80.27,28.8
+385,Chennai,1992,Tamil Nadu,South,13.08,80.27,28.8
+386,Chennai,1251,Tamil Nadu,South,13.08,80.27,28.8
+387,Chennai,2846,Tamil Nadu,South,13.08,80.27,28.8
+388,Kolkata,1694,West Bengal,East,22.57,88.36,22.4
+390,Chennai,4554,Tamil Nadu,South,13.08,80.27,28.8
+391,Delhi,1599,Delhi,North,28.61,77.21,17.7
+392,Chennai,2694,Tamil Nadu,South,13.08,80.27,28.8
+393,Mumbai,4921,Maharashtra,West,19.08,72.88,23.7
+394,Delhi,3737,Delhi,North,28.61,77.21,17.7
+395,Delhi,1156,Delhi,North,28.61,77.21,17.7
+396,Kolkata,2994,West Bengal,East,22.57,88.36,22.4
+397,Chennai,3137,Tamil Nadu,South,13.08,80.27,28.8
+398,Chennai,3301,Tamil Nadu,South,13.08,80.27,28.8
+399,Mumbai,222,Maharashtra,West,19.08,72.88,23.7
+400,Mumbai,1566,Maharashtra,West,19.08,72.88,23.7
+401,Chennai,4287,Tamil Nadu,South,13.08,80.27,28.8
+402,Kolkata,1282,West Bengal,East,22.57,88.36,22.4
+403,Mumbai,1568,Maharashtra,West,19.08,72.88,23.7
+404,Kolkata,1680,West Bengal,East,22.57,88.36,22.4
+405,Mumbai,969,Maharashtra,West,19.08,72.88,23.7
+406,Delhi,861,Delhi,North,28.61,77.21,17.7
+407,Mumbai,1800,Maharashtra,West,19.08,72.88,23.7
+408,Chennai,4384,Tamil Nadu,South,13.08,80.27,28.8
+409,Kolkata,107,West Bengal,East,22.57,88.36,22.4
+410,Chennai,1487,Tamil Nadu,South,13.08,80.27,28.8
+411,Chennai,397,Tamil Nadu,South,13.08,80.27,28.8
+412,Chennai,2851,Tamil Nadu,South,13.08,80.27,28.8
+413,Mumbai,1327,Maharashtra,West,19.08,72.88,23.7
+414,Chennai,3980,Tamil Nadu,South,13.08,80.27,28.8
+415,Chennai,2966,Tamil Nadu,South,13.08,80.27,28.8
+416,Delhi,3940,Delhi,North,28.61,77.21,17.7
+417,Kolkata,3211,West Bengal,East,22.57,88.36,22.4
+418,Chennai,2248,Tamil Nadu,South,13.08,80.27,28.8
+419,Mumbai,4318,Maharashtra,West,19.08,72.88,23.7
+420,Delhi,2433,Delhi,North,28.61,77.21,17.7
+421,Kolkata,4754,West Bengal,East,22.57,88.36,22.4
+422,Delhi,4974,Delhi,North,28.61,77.21,17.7
+423,Kolkata,2986,West Bengal,East,22.57,88.36,22.4
+424,Delhi,3405,Delhi,North,28.61,77.21,17.7
+425,Mumbai,1352,Maharashtra,West,19.08,72.88,23.7
+426,Chennai,4091,Tamil Nadu,South,13.08,80.27,28.8
+427,Kolkata,3390,West Bengal,East,22.57,88.36,22.4
+428,Kolkata,4522,West Bengal,East,22.57,88.36,22.4
+429,Chennai,1408,Tamil Nadu,South,13.08,80.27,28.8
+430,Delhi,3959,Delhi,North,28.61,77.21,17.7
+431,Chennai,2404,Tamil Nadu,South,13.08,80.27,28.8
+432,Delhi,1007,Delhi,North,28.61,77.21,17.7
+433,Kolkata,938,West Bengal,East,22.57,88.36,22.4
+434,Chennai,2854,Tamil Nadu,South,13.08,80.27,28.8
+435,Mumbai,1665,Maharashtra,West,19.08,72.88,23.7
+436,Chennai,599,Tamil Nadu,South,13.08,80.27,28.8
+437,Delhi,2193,Delhi,North,28.61,77.21,17.7
+438,Kolkata,3299,West Bengal,East,22.57,88.36,22.4
+439,Chennai,1662,Tamil Nadu,South,13.08,80.27,28.8
+440,Mumbai,4781,Maharashtra,West,19.08,72.88,23.7
+441,Kolkata,3919,West Bengal,East,22.57,88.36,22.4
+442,Mumbai,2612,Maharashtra,West,19.08,72.88,23.7
+443,Chennai,4679,Tamil Nadu,South,13.08,80.27,28.8
+444,Mumbai,2221,Maharashtra,West,19.08,72.88,23.7
+445,Delhi,784,Delhi,North,28.61,77.21,17.7
+446,Delhi,275,Delhi,North,28.61,77.21,17.7
+447,Mumbai,4696,Maharashtra,West,19.08,72.88,23.7
+448,Kolkata,4802,West Bengal,East,22.57,88.36,22.4
+449,Delhi,3722,Delhi,North,28.61,77.21,17.7
+450,Mumbai,604,Maharashtra,West,19.08,72.88,23.7
+451,Chennai,1538,Tamil Nadu,South,13.08,80.27,28.8
+452,Kolkata,301,West Bengal,East,22.57,88.36,22.4
+453,Mumbai,351,Maharashtra,West,19.08,72.88,23.7
+454,Chennai,1305,Tamil Nadu,South,13.08,80.27,28.8
+455,Delhi,2903,Delhi,North,28.61,77.21,17.7
+456,Delhi,421,Delhi,North,28.61,77.21,17.7
+457,Chennai,4924,Tamil Nadu,South,13.08,80.27,28.8
+458,Delhi,2330,Delhi,North,28.61,77.21,17.7
+459,Kolkata,1392,West Bengal,East,22.57,88.36,22.4
+460,Chennai,2628,Tamil Nadu,South,13.08,80.27,28.8
+461,Delhi,3971,Delhi,North,28.61,77.21,17.7
+462,Chennai,1631,Tamil Nadu,South,13.08,80.27,28.8
+463,Delhi,332,Delhi,North,28.61,77.21,17.7
+464,Mumbai,349,Maharashtra,West,19.08,72.88,23.7
+465,Chennai,4274,Tamil Nadu,South,13.08,80.27,28.8
+466,Kolkata,646,West Bengal,East,22.57,88.36,22.4
+467,Chennai,3214,Tamil Nadu,South,13.08,80.27,28.8
+468,Delhi,1984,Delhi,North,28.61,77.21,17.7
+469,Chennai,3909,Tamil Nadu,South,13.08,80.27,28.8
+470,Kolkata,396,West Bengal,East,22.57,88.36,22.4
+471,Delhi,4499,Delhi,North,28.61,77.21,17.7
+472,Kolkata,3521,West Bengal,East,22.57,88.36,22.4
+473,Mumbai,2301,Maharashtra,West,19.08,72.88,23.7
+474,Mumbai,1114,Maharashtra,West,19.08,72.88,23.7
+475,Delhi,4887,Delhi,North,28.61,77.21,17.7
+476,Kolkata,1580,West Bengal,East,22.57,88.36,22.4
+477,Kolkata,2503,West Bengal,East,22.57,88.36,22.4
+478,Chennai,2031,Tamil Nadu,South,13.08,80.27,28.8
+479,Delhi,1229,Delhi,North,28.61,77.21,17.7
+480,Chennai,2141,Tamil Nadu,South,13.08,80.27,28.8
+482,Kolkata,108,West Bengal,East,22.57,88.36,22.4
+483,Mumbai,1520,Maharashtra,West,19.08,72.88,23.7
+484,Kolkata,649,West Bengal,East,22.57,88.36,22.4
+485,Mumbai,2132,Maharashtra,West,19.08,72.88,23.7
+487,Mumbai,896,Maharashtra,West,19.08,72.88,23.7
+488,Delhi,106,Delhi,North,28.61,77.21,17.7
+489,Kolkata,644,West Bengal,East,22.57,88.36,22.4
+490,Delhi,2590,Delhi,North,28.61,77.21,17.7
+491,Kolkata,1446,West Bengal,East,22.57,88.36,22.4
+492,Kolkata,2498,West Bengal,East,22.57,88.36,22.4
+493,Kolkata,243,West Bengal,East,22.57,88.36,22.4
+494,Delhi,1732,Delhi,North,28.61,77.21,17.7
+495,Mumbai,2109,Maharashtra,West,19.08,72.88,23.7
+496,Mumbai,2213,Maharashtra,West,19.08,72.88,23.7
+497,Chennai,2800,Tamil Nadu,South,13.08,80.27,28.8
+498,Mumbai,3924,Maharashtra,West,19.08,72.88,23.7
+499,Kolkata,2389,West Bengal,East,22.57,88.36,22.4
+500,Mumbai,4221,Maharashtra,West,19.08,72.88,23.7
+501,Chennai,2695,Tamil Nadu,South,13.08,80.27,28.8
+502,Delhi,1375,Delhi,North,28.61,77.21,17.7
+503,Kolkata,1222,West Bengal,East,22.57,88.36,22.4
+504,Kolkata,1680,West Bengal,East,22.57,88.36,22.4
+505,Mumbai,3027,Maharashtra,West,19.08,72.88,23.7
+506,Mumbai,1288,Maharashtra,West,19.08,72.88,23.7
+507,Delhi,4579,Delhi,North,28.61,77.21,17.7
+508,Chennai,2451,Tamil Nadu,South,13.08,80.27,28.8
+509,Mumbai,4330,Maharashtra,West,19.08,72.88,23.7
+510,Chennai,3447,Tamil Nadu,South,13.08,80.27,28.8
+511,Kolkata,1733,West Bengal,East,22.57,88.36,22.4
+512,Delhi,1218,Delhi,North,28.61,77.21,17.7
+513,Kolkata,3745,West Bengal,East,22.57,88.36,22.4
+514,Kolkata,1720,West Bengal,East,22.57,88.36,22.4
+515,Kolkata,1309,West Bengal,East,22.57,88.36,22.4
+516,Chennai,4658,Tamil Nadu,South,13.08,80.27,28.8
+517,Kolkata,2464,West Bengal,East,22.57,88.36,22.4
+518,Chennai,337,Tamil Nadu,South,13.08,80.27,28.8
+519,Mumbai,2524,Maharashtra,West,19.08,72.88,23.7
+520,Delhi,2357,Delhi,North,28.61,77.21,17.7
+521,Mumbai,4333,Maharashtra,West,19.08,72.88,23.7
+522,Chennai,3586,Tamil Nadu,South,13.08,80.27,28.8
+523,Chennai,1037,Tamil Nadu,South,13.08,80.27,28.8
+524,Kolkata,837,West Bengal,East,22.57,88.36,22.4
+525,Mumbai,3057,Maharashtra,West,19.08,72.88,23.7
+526,Mumbai,332,Maharashtra,West,19.08,72.88,23.7
+527,Kolkata,1663,West Bengal,East,22.57,88.36,22.4
+528,Chennai,777,Tamil Nadu,South,13.08,80.27,28.8
+529,Kolkata,200,West Bengal,East,22.57,88.36,22.4
+530,Kolkata,4602,West Bengal,East,22.57,88.36,22.4
+531,Delhi,540,Delhi,North,28.61,77.21,17.7
+532,Chennai,145,Tamil Nadu,South,13.08,80.27,28.8
+533,Chennai,4671,Tamil Nadu,South,13.08,80.27,28.8
+534,Mumbai,1022,Maharashtra,West,19.08,72.88,23.7
+535,Delhi,4101,Delhi,North,28.61,77.21,17.7
+536,Chennai,253,Tamil Nadu,South,13.08,80.27,28.8
+537,Mumbai,852,Maharashtra,West,19.08,72.88,23.7
+538,Chennai,642,Tamil Nadu,South,13.08,80.27,28.8
+539,Delhi,3560,Delhi,North,28.61,77.21,17.7
+540,Chennai,3138,Tamil Nadu,South,13.08,80.27,28.8
+541,Delhi,2429,Delhi,North,28.61,77.21,17.7
+542,Chennai,1284,Tamil Nadu,South,13.08,80.27,28.8
+543,Chennai,535,Tamil Nadu,South,13.08,80.27,28.8
+544,Chennai,2889,Tamil Nadu,South,13.08,80.27,28.8
+545,Kolkata,1230,West Bengal,East,22.57,88.36,22.4
+546,Chennai,2991,Tamil Nadu,South,13.08,80.27,28.8
+547,Mumbai,3468,Maharashtra,West,19.08,72.88,23.7
+548,Delhi,4262,Delhi,North,28.61,77.21,17.7
+549,Delhi,2520,Delhi,North,28.61,77.21,17.7
+550,Delhi,123,Delhi,North,28.61,77.21,17.7
+551,Chennai,1475,Tamil Nadu,South,13.08,80.27,28.8
+552,Mumbai,4281,Maharashtra,West,19.08,72.88,23.7
+553,Kolkata,2712,West Bengal,East,22.57,88.36,22.4
+554,Mumbai,3133,Maharashtra,West,19.08,72.88,23.7
+555,Kolkata,2343,West Bengal,East,22.57,88.36,22.4
+556,Delhi,897,Delhi,North,28.61,77.21,17.7
+557,Delhi,4493,Delhi,North,28.61,77.21,17.7
+558,Kolkata,3887,West Bengal,East,22.57,88.36,22.4
+559,Kolkata,4976,West Bengal,East,22.57,88.36,22.4
+560,Kolkata,4291,West Bengal,East,22.57,88.36,22.4
+561,Delhi,1526,Delhi,North,28.61,77.21,17.7
+562,Chennai,1345,Tamil Nadu,South,13.08,80.27,28.8
+563,Mumbai,1317,Maharashtra,West,19.08,72.88,23.7
+564,Chennai,4602,Tamil Nadu,South,13.08,80.27,28.8
+565,Kolkata,2828,West Bengal,East,22.57,88.36,22.4
+566,Chennai,2326,Tamil Nadu,South,13.08,80.27,28.8
+567,Chennai,4844,Tamil Nadu,South,13.08,80.27,28.8
+568,Chennai,3056,Tamil Nadu,South,13.08,80.27,28.8
+569,Delhi,4556,Delhi,North,28.61,77.21,17.7
+570,Delhi,4924,Delhi,North,28.61,77.21,17.7
+571,Kolkata,489,West Bengal,East,22.57,88.36,22.4
+572,Mumbai,1871,Maharashtra,West,19.08,72.88,23.7
+573,Mumbai,3697,Maharashtra,West,19.08,72.88,23.7
+574,Chennai,4084,Tamil Nadu,South,13.08,80.27,28.8
+575,Chennai,827,Tamil Nadu,South,13.08,80.27,28.8
+576,Mumbai,1660,Maharashtra,West,19.08,72.88,23.7
+577,Kolkata,2786,West Bengal,East,22.57,88.36,22.4
+578,Delhi,4016,Delhi,North,28.61,77.21,17.7
+579,Kolkata,653,West Bengal,East,22.57,88.36,22.4
+580,Chennai,3043,Tamil Nadu,South,13.08,80.27,28.8
+581,Chennai,1552,Tamil Nadu,South,13.08,80.27,28.8
+582,Kolkata,1160,West Bengal,East,22.57,88.36,22.4
+584,Chennai,2128,Tamil Nadu,South,13.08,80.27,28.8
+585,Mumbai,3214,Maharashtra,West,19.08,72.88,23.7
+586,Kolkata,1656,West Bengal,East,22.57,88.36,22.4
+587,Delhi,4134,Delhi,North,28.61,77.21,17.7
+588,Chennai,482,Tamil Nadu,South,13.08,80.27,28.8
+589,Kolkata,4323,West Bengal,East,22.57,88.36,22.4
+590,Kolkata,246,West Bengal,East,22.57,88.36,22.4
+591,Kolkata,3705,West Bengal,East,22.57,88.36,22.4
+592,Kolkata,1797,West Bengal,East,22.57,88.36,22.4
+593,Chennai,1978,Tamil Nadu,South,13.08,80.27,28.8
+594,Kolkata,193,West Bengal,East,22.57,88.36,22.4
+595,Mumbai,3540,Maharashtra,West,19.08,72.88,23.7
+596,Kolkata,910,West Bengal,East,22.57,88.36,22.4
+597,Delhi,3329,Delhi,North,28.61,77.21,17.7
+598,Kolkata,3653,West Bengal,East,22.57,88.36,22.4
+599,Delhi,4241,Delhi,North,28.61,77.21,17.7
+600,Delhi,3569,Delhi,North,28.61,77.21,17.7
+602,Kolkata,3719,West Bengal,East,22.57,88.36,22.4
+603,Delhi,4147,Delhi,North,28.61,77.21,17.7
+604,Chennai,1654,Tamil Nadu,South,13.08,80.27,28.8
+605,Kolkata,708,West Bengal,East,22.57,88.36,22.4
+606,Delhi,4461,Delhi,North,28.61,77.21,17.7
+607,Mumbai,824,Maharashtra,West,19.08,72.88,23.7
+608,Delhi,3009,Delhi,North,28.61,77.21,17.7
+609,Kolkata,1257,West Bengal,East,22.57,88.36,22.4
+610,Kolkata,717,West Bengal,East,22.57,88.36,22.4
+611,Kolkata,3904,West Bengal,East,22.57,88.36,22.4
+612,Mumbai,804,Maharashtra,West,19.08,72.88,23.7
+613,Kolkata,3384,West Bengal,East,22.57,88.36,22.4
+614,Mumbai,3496,Maharashtra,West,19.08,72.88,23.7
+615,Delhi,395,Delhi,North,28.61,77.21,17.7
+616,Delhi,947,Delhi,North,28.61,77.21,17.7
+617,Chennai,3992,Tamil Nadu,South,13.08,80.27,28.8
+618,Mumbai,2585,Maharashtra,West,19.08,72.88,23.7
+619,Chennai,694,Tamil Nadu,South,13.08,80.27,28.8
+620,Chennai,4959,Tamil Nadu,South,13.08,80.27,28.8
+621,Mumbai,1398,Maharashtra,West,19.08,72.88,23.7
+622,Mumbai,119,Maharashtra,West,19.08,72.88,23.7
+623,Chennai,4628,Tamil Nadu,South,13.08,80.27,28.8
+624,Mumbai,181,Maharashtra,West,19.08,72.88,23.7
+625,Delhi,2811,Delhi,North,28.61,77.21,17.7
+626,Chennai,4966,Tamil Nadu,South,13.08,80.27,28.8
+627,Mumbai,2931,Maharashtra,West,19.08,72.88,23.7
+628,Mumbai,2964,Maharashtra,West,19.08,72.88,23.7
+629,Delhi,2002,Delhi,North,28.61,77.21,17.7
+630,Mumbai,721,Maharashtra,West,19.08,72.88,23.7
+631,Delhi,2906,Delhi,North,28.61,77.21,17.7
+632,Mumbai,4496,Maharashtra,West,19.08,72.88,23.7
+633,Mumbai,546,Maharashtra,West,19.08,72.88,23.7
+634,Mumbai,4413,Maharashtra,West,19.08,72.88,23.7
+635,Chennai,2133,Tamil Nadu,South,13.08,80.27,28.8
+636,Delhi,2727,Delhi,North,28.61,77.21,17.7
+637,Chennai,910,Tamil Nadu,South,13.08,80.27,28.8
+638,Mumbai,3146,Maharashtra,West,19.08,72.88,23.7
+639,Kolkata,993,West Bengal,East,22.57,88.36,22.4
+640,Kolkata,1438,West Bengal,East,22.57,88.36,22.4
+641,Delhi,3635,Delhi,North,28.61,77.21,17.7
+642,Kolkata,347,West Bengal,East,22.57,88.36,22.4
+643,Kolkata,2291,West Bengal,East,22.57,88.36,22.4
+644,Mumbai,3013,Maharashtra,West,19.08,72.88,23.7
+645,Kolkata,746,West Bengal,East,22.57,88.36,22.4
+646,Mumbai,1544,Maharashtra,West,19.08,72.88,23.7
+647,Mumbai,1783,Maharashtra,West,19.08,72.88,23.7
+648,Delhi,3351,Delhi,North,28.61,77.21,17.7
+649,Kolkata,4885,West Bengal,East,22.57,88.36,22.4
+650,Kolkata,4197,West Bengal,East,22.57,88.36,22.4
+651,Chennai,1029,Tamil Nadu,South,13.08,80.27,28.8
+652,Delhi,188,Delhi,North,28.61,77.21,17.7
+653,Chennai,354,Tamil Nadu,South,13.08,80.27,28.8
+654,Kolkata,3018,West Bengal,East,22.57,88.36,22.4
+655,Delhi,865,Delhi,North,28.61,77.21,17.7
+656,Delhi,1233,Delhi,North,28.61,77.21,17.7
+657,Kolkata,4252,West Bengal,East,22.57,88.36,22.4
+658,Delhi,4382,Delhi,North,28.61,77.21,17.7
+659,Chennai,4211,Tamil Nadu,South,13.08,80.27,28.8
+660,Mumbai,1342,Maharashtra,West,19.08,72.88,23.7
+661,Chennai,3136,Tamil Nadu,South,13.08,80.27,28.8
+662,Delhi,3092,Delhi,North,28.61,77.21,17.7
+663,Chennai,1007,Tamil Nadu,South,13.08,80.27,28.8
+664,Chennai,2812,Tamil Nadu,South,13.08,80.27,28.8
+665,Delhi,2673,Delhi,North,28.61,77.21,17.7
+666,Delhi,2041,Delhi,North,28.61,77.21,17.7
+667,Delhi,3783,Delhi,North,28.61,77.21,17.7
+668,Kolkata,3420,West Bengal,East,22.57,88.36,22.4
+669,Kolkata,2710,West Bengal,East,22.57,88.36,22.4
+670,Chennai,3656,Tamil Nadu,South,13.08,80.27,28.8
+671,Kolkata,3839,West Bengal,East,22.57,88.36,22.4
+672,Delhi,2877,Delhi,North,28.61,77.21,17.7
+673,Delhi,1411,Delhi,North,28.61,77.21,17.7
+674,Chennai,3816,Tamil Nadu,South,13.08,80.27,28.8
+675,Delhi,3616,Delhi,North,28.61,77.21,17.7
+676,Delhi,4918,Delhi,North,28.61,77.21,17.7
+677,Delhi,833,Delhi,North,28.61,77.21,17.7
+678,Chennai,2154,Tamil Nadu,South,13.08,80.27,28.8
+679,Delhi,4628,Delhi,North,28.61,77.21,17.7
+681,Delhi,4718,Delhi,North,28.61,77.21,17.7
+682,Chennai,161,Tamil Nadu,South,13.08,80.27,28.8
+683,Kolkata,272,West Bengal,East,22.57,88.36,22.4
+684,Kolkata,4000,West Bengal,East,22.57,88.36,22.4
+685,Chennai,1856,Tamil Nadu,South,13.08,80.27,28.8
+686,Kolkata,2649,West Bengal,East,22.57,88.36,22.4
+687,Mumbai,2197,Maharashtra,West,19.08,72.88,23.7
+688,Delhi,2099,Delhi,North,28.61,77.21,17.7
+689,Mumbai,4703,Maharashtra,West,19.08,72.88,23.7
+690,Kolkata,560,West Bengal,East,22.57,88.36,22.4
+691,Kolkata,3883,West Bengal,East,22.57,88.36,22.4
+692,Kolkata,4459,West Bengal,East,22.57,88.36,22.4
+693,Kolkata,3321,West Bengal,East,22.57,88.36,22.4
+694,Kolkata,2035,West Bengal,East,22.57,88.36,22.4
+695,Chennai,884,Tamil Nadu,South,13.08,80.27,28.8
+696,Mumbai,3444,Maharashtra,West,19.08,72.88,23.7
+697,Delhi,2397,Delhi,North,28.61,77.21,17.7
+698,Delhi,831,Delhi,North,28.61,77.21,17.7
+699,Chennai,1862,Tamil Nadu,South,13.08,80.27,28.8
+700,Chennai,4811,Tamil Nadu,South,13.08,80.27,28.8
+701,Chennai,1400,Tamil Nadu,South,13.08,80.27,28.8
+702,Delhi,974,Delhi,North,28.61,77.21,17.7
+703,Chennai,3441,Tamil Nadu,South,13.08,80.27,28.8
+704,Chennai,1077,Tamil Nadu,South,13.08,80.27,28.8
+705,Chennai,4607,Tamil Nadu,South,13.08,80.27,28.8
+706,Delhi,4309,Delhi,North,28.61,77.21,17.7
+707,Chennai,4919,Tamil Nadu,South,13.08,80.27,28.8
+708,Delhi,4571,Delhi,North,28.61,77.21,17.7
+709,Mumbai,1294,Maharashtra,West,19.08,72.88,23.7
+710,Mumbai,1139,Maharashtra,West,19.08,72.88,23.7
+711,Delhi,1778,Delhi,North,28.61,77.21,17.7
+712,Delhi,2402,Delhi,North,28.61,77.21,17.7
+713,Delhi,4411,Delhi,North,28.61,77.21,17.7
+714,Kolkata,3694,West Bengal,East,22.57,88.36,22.4
+715,Kolkata,3257,West Bengal,East,22.57,88.36,22.4
+716,Kolkata,4403,West Bengal,East,22.57,88.36,22.4
+717,Delhi,3264,Delhi,North,28.61,77.21,17.7
+718,Mumbai,1957,Maharashtra,West,19.08,72.88,23.7
+719,Chennai,2123,Tamil Nadu,South,13.08,80.27,28.8
+720,Delhi,2633,Delhi,North,28.61,77.21,17.7
+722,Kolkata,3734,West Bengal,East,22.57,88.36,22.4
+723,Kolkata,3298,West Bengal,East,22.57,88.36,22.4
+724,Chennai,3682,Tamil Nadu,South,13.08,80.27,28.8
+725,Kolkata,2716,West Bengal,East,22.57,88.36,22.4
+726,Chennai,3936,Tamil Nadu,South,13.08,80.27,28.8
+727,Delhi,4753,Delhi,North,28.61,77.21,17.7
+728,Chennai,2892,Tamil Nadu,South,13.08,80.27,28.8
+729,Mumbai,2277,Maharashtra,West,19.08,72.88,23.7
+730,Delhi,612,Delhi,North,28.61,77.21,17.7
+731,Delhi,3915,Delhi,North,28.61,77.21,17.7
+732,Mumbai,4529,Maharashtra,West,19.08,72.88,23.7
+733,Kolkata,3527,West Bengal,East,22.57,88.36,22.4
+734,Kolkata,4341,West Bengal,East,22.57,88.36,22.4
+735,Chennai,4319,Tamil Nadu,South,13.08,80.27,28.8
+736,Delhi,4010,Delhi,North,28.61,77.21,17.7
+737,Delhi,2564,Delhi,North,28.61,77.21,17.7
+738,Mumbai,589,Maharashtra,West,19.08,72.88,23.7
+739,Delhi,115,Delhi,North,28.61,77.21,17.7
+740,Kolkata,1101,West Bengal,East,22.57,88.36,22.4
+741,Kolkata,2212,West Bengal,East,22.57,88.36,22.4
+742,Kolkata,3743,West Bengal,East,22.57,88.36,22.4
+743,Delhi,2333,Delhi,North,28.61,77.21,17.7
+744,Mumbai,213,Maharashtra,West,19.08,72.88,23.7
+745,Kolkata,1130,West Bengal,East,22.57,88.36,22.4
+746,Mumbai,4898,Maharashtra,West,19.08,72.88,23.7
+747,Delhi,4941,Delhi,North,28.61,77.21,17.7
+748,Mumbai,1948,Maharashtra,West,19.08,72.88,23.7
+749,Mumbai,4044,Maharashtra,West,19.08,72.88,23.7
+750,Chennai,3624,Tamil Nadu,South,13.08,80.27,28.8
+751,Chennai,4663,Tamil Nadu,South,13.08,80.27,28.8
+752,Chennai,4449,Tamil Nadu,South,13.08,80.27,28.8
+753,Chennai,3180,Tamil Nadu,South,13.08,80.27,28.8
+754,Kolkata,2033,West Bengal,East,22.57,88.36,22.4
+755,Delhi,3170,Delhi,North,28.61,77.21,17.7
+756,Mumbai,1663,Maharashtra,West,19.08,72.88,23.7
+757,Delhi,1805,Delhi,North,28.61,77.21,17.7
+758,Mumbai,3082,Maharashtra,West,19.08,72.88,23.7
+759,Chennai,2899,Tamil Nadu,South,13.08,80.27,28.8
+760,Delhi,2946,Delhi,North,28.61,77.21,17.7
+761,Chennai,1984,Tamil Nadu,South,13.08,80.27,28.8
+762,Delhi,2104,Delhi,North,28.61,77.21,17.7
+763,Kolkata,149,West Bengal,East,22.57,88.36,22.4
+764,Kolkata,3048,West Bengal,East,22.57,88.36,22.4
+765,Mumbai,2921,Maharashtra,West,19.08,72.88,23.7
+766,Kolkata,4683,West Bengal,East,22.57,88.36,22.4
+767,Delhi,2570,Delhi,North,28.61,77.21,17.7
+768,Mumbai,2391,Maharashtra,West,19.08,72.88,23.7
+769,Chennai,431,Tamil Nadu,South,13.08,80.27,28.8
+770,Mumbai,1064,Maharashtra,West,19.08,72.88,23.7
+771,Delhi,1756,Delhi,North,28.61,77.21,17.7
+772,Kolkata,1948,West Bengal,East,22.57,88.36,22.4
+773,Chennai,1877,Tamil Nadu,South,13.08,80.27,28.8
+774,Delhi,2031,Delhi,North,28.61,77.21,17.7
+775,Kolkata,3867,West Bengal,East,22.57,88.36,22.4
+776,Kolkata,742,West Bengal,East,22.57,88.36,22.4
+778,Chennai,898,Tamil Nadu,South,13.08,80.27,28.8
+779,Mumbai,1608,Maharashtra,West,19.08,72.88,23.7
+780,Kolkata,3454,West Bengal,East,22.57,88.36,22.4
+781,Kolkata,329,West Bengal,East,22.57,88.36,22.4
+782,Delhi,1763,Delhi,North,28.61,77.21,17.7
+783,Chennai,216,Tamil Nadu,South,13.08,80.27,28.8
+784,Chennai,4779,Tamil Nadu,South,13.08,80.27,28.8
+785,Mumbai,3663,Maharashtra,West,19.08,72.88,23.7
+786,Delhi,1293,Delhi,North,28.61,77.21,17.7
+787,Chennai,1071,Tamil Nadu,South,13.08,80.27,28.8
+788,Delhi,584,Delhi,North,28.61,77.21,17.7
+789,Delhi,2417,Delhi,North,28.61,77.21,17.7
+790,Chennai,3792,Tamil Nadu,South,13.08,80.27,28.8
+791,Chennai,2962,Tamil Nadu,South,13.08,80.27,28.8
+792,Mumbai,4417,Maharashtra,West,19.08,72.88,23.7
+793,Delhi,1784,Delhi,North,28.61,77.21,17.7
+794,Kolkata,1462,West Bengal,East,22.57,88.36,22.4
+795,Mumbai,2442,Maharashtra,West,19.08,72.88,23.7
+796,Mumbai,1090,Maharashtra,West,19.08,72.88,23.7
+797,Kolkata,4880,West Bengal,East,22.57,88.36,22.4
+798,Mumbai,1010,Maharashtra,West,19.08,72.88,23.7
+799,Mumbai,2446,Maharashtra,West,19.08,72.88,23.7
+800,Mumbai,2657,Maharashtra,West,19.08,72.88,23.7
+801,Chennai,379,Tamil Nadu,South,13.08,80.27,28.8
+802,Mumbai,2395,Maharashtra,West,19.08,72.88,23.7
+803,Delhi,2328,Delhi,North,28.61,77.21,17.7
+804,Kolkata,1371,West Bengal,East,22.57,88.36,22.4
+805,Delhi,727,Delhi,North,28.61,77.21,17.7
+806,Kolkata,321,West Bengal,East,22.57,88.36,22.4
+807,Delhi,142,Delhi,North,28.61,77.21,17.7
+808,Chennai,2459,Tamil Nadu,South,13.08,80.27,28.8
+809,Mumbai,540,Maharashtra,West,19.08,72.88,23.7
+810,Kolkata,4800,West Bengal,East,22.57,88.36,22.4
+811,Chennai,1299,Tamil Nadu,South,13.08,80.27,28.8
+812,Kolkata,3297,West Bengal,East,22.57,88.36,22.4
+813,Delhi,3400,Delhi,North,28.61,77.21,17.7
+814,Mumbai,2527,Maharashtra,West,19.08,72.88,23.7
+815,Kolkata,4429,West Bengal,East,22.57,88.36,22.4
+816,Kolkata,642,West Bengal,East,22.57,88.36,22.4
+817,Chennai,1246,Tamil Nadu,South,13.08,80.27,28.8
+818,Chennai,1336,Tamil Nadu,South,13.08,80.27,28.8
+819,Delhi,763,Delhi,North,28.61,77.21,17.7
+820,Kolkata,1544,West Bengal,East,22.57,88.36,22.4
+821,Chennai,1632,Tamil Nadu,South,13.08,80.27,28.8
+822,Delhi,3847,Delhi,North,28.61,77.21,17.7
+823,Chennai,1577,Tamil Nadu,South,13.08,80.27,28.8
+824,Delhi,4395,Delhi,North,28.61,77.21,17.7
+825,Delhi,3886,Delhi,North,28.61,77.21,17.7
+826,Chennai,4518,Tamil Nadu,South,13.08,80.27,28.8
+827,Delhi,615,Delhi,North,28.61,77.21,17.7
+828,Kolkata,4924,West Bengal,East,22.57,88.36,22.4
+829,Kolkata,3108,West Bengal,East,22.57,88.36,22.4
+830,Chennai,4913,Tamil Nadu,South,13.08,80.27,28.8
+831,Chennai,1838,Tamil Nadu,South,13.08,80.27,28.8
+832,Chennai,4769,Tamil Nadu,South,13.08,80.27,28.8
+833,Mumbai,2984,Maharashtra,West,19.08,72.88,23.7
+834,Chennai,451,Tamil Nadu,South,13.08,80.27,28.8
+835,Kolkata,2109,West Bengal,East,22.57,88.36,22.4
+836,Kolkata,775,West Bengal,East,22.57,88.36,22.4
+837,Kolkata,4712,West Bengal,East,22.57,88.36,22.4
+838,Chennai,1591,Tamil Nadu,South,13.08,80.27,28.8
+839,Chennai,1189,Tamil Nadu,South,13.08,80.27,28.8
+840,Kolkata,2809,West Bengal,East,22.57,88.36,22.4
+842,Delhi,575,Delhi,North,28.61,77.21,17.7
+843,Kolkata,4100,West Bengal,East,22.57,88.36,22.4
+844,Chennai,4244,Tamil Nadu,South,13.08,80.27,28.8
+845,Chennai,3740,Tamil Nadu,South,13.08,80.27,28.8
+846,Chennai,3122,Tamil Nadu,South,13.08,80.27,28.8
+847,Chennai,2072,Tamil Nadu,South,13.08,80.27,28.8
+848,Chennai,2757,Tamil Nadu,South,13.08,80.27,28.8
+849,Kolkata,2652,West Bengal,East,22.57,88.36,22.4
+850,Delhi,910,Delhi,North,28.61,77.21,17.7
+851,Chennai,500,Tamil Nadu,South,13.08,80.27,28.8
+852,Kolkata,1340,West Bengal,East,22.57,88.36,22.4
+853,Kolkata,2326,West Bengal,East,22.57,88.36,22.4
+854,Chennai,885,Tamil Nadu,South,13.08,80.27,28.8
+855,Mumbai,622,Maharashtra,West,19.08,72.88,23.7
+856,Kolkata,4274,West Bengal,East,22.57,88.36,22.4
+857,Chennai,1937,Tamil Nadu,South,13.08,80.27,28.8
+858,Chennai,2962,Tamil Nadu,South,13.08,80.27,28.8
+859,Delhi,2667,Delhi,North,28.61,77.21,17.7
+860,Kolkata,3702,West Bengal,East,22.57,88.36,22.4
+861,Kolkata,3725,West Bengal,East,22.57,88.36,22.4
+862,Kolkata,1550,West Bengal,East,22.57,88.36,22.4
+863,Chennai,4254,Tamil Nadu,South,13.08,80.27,28.8
+864,Kolkata,1919,West Bengal,East,22.57,88.36,22.4
+865,Kolkata,4192,West Bengal,East,22.57,88.36,22.4
+866,Delhi,2083,Delhi,North,28.61,77.21,17.7
+867,Kolkata,643,West Bengal,East,22.57,88.36,22.4
+868,Kolkata,3824,West Bengal,East,22.57,88.36,22.4
+869,Mumbai,247,Maharashtra,West,19.08,72.88,23.7
+870,Chennai,3884,Tamil Nadu,South,13.08,80.27,28.8
+871,Mumbai,311,Maharashtra,West,19.08,72.88,23.7
+872,Chennai,1113,Tamil Nadu,South,13.08,80.27,28.8
+873,Chennai,3056,Tamil Nadu,South,13.08,80.27,28.8
+875,Delhi,2101,Delhi,North,28.61,77.21,17.7
+876,Delhi,691,Delhi,North,28.61,77.21,17.7
+877,Delhi,1241,Delhi,North,28.61,77.21,17.7
+878,Delhi,4490,Delhi,North,28.61,77.21,17.7
+879,Delhi,3661,Delhi,North,28.61,77.21,17.7
+880,Delhi,591,Delhi,North,28.61,77.21,17.7
+881,Chennai,1985,Tamil Nadu,South,13.08,80.27,28.8
+882,Kolkata,1396,West Bengal,East,22.57,88.36,22.4
+883,Mumbai,971,Maharashtra,West,19.08,72.88,23.7
+884,Chennai,4247,Tamil Nadu,South,13.08,80.27,28.8
+885,Kolkata,3126,West Bengal,East,22.57,88.36,22.4
+886,Delhi,979,Delhi,North,28.61,77.21,17.7
+887,Chennai,3288,Tamil Nadu,South,13.08,80.27,28.8
+888,Chennai,2126,Tamil Nadu,South,13.08,80.27,28.8
+889,Chennai,401,Tamil Nadu,South,13.08,80.27,28.8
+890,Mumbai,2304,Maharashtra,West,19.08,72.88,23.7
+891,Chennai,1007,Tamil Nadu,South,13.08,80.27,28.8
+892,Delhi,1301,Delhi,North,28.61,77.21,17.7
+893,Delhi,4407,Delhi,North,28.61,77.21,17.7
+894,Kolkata,3580,West Bengal,East,22.57,88.36,22.4
+895,Delhi,757,Delhi,North,28.61,77.21,17.7
+896,Delhi,4271,Delhi,North,28.61,77.21,17.7
+897,Delhi,2914,Delhi,North,28.61,77.21,17.7
+898,Chennai,4385,Tamil Nadu,South,13.08,80.27,28.8
+899,Chennai,3760,Tamil Nadu,South,13.08,80.27,28.8
+900,Delhi,1762,Delhi,North,28.61,77.21,17.7
+901,Chennai,2720,Tamil Nadu,South,13.08,80.27,28.8
+902,Chennai,2701,Tamil Nadu,South,13.08,80.27,28.8
+903,Chennai,3627,Tamil Nadu,South,13.08,80.27,28.8
+904,Kolkata,1317,West Bengal,East,22.57,88.36,22.4
+905,Mumbai,1732,Maharashtra,West,19.08,72.88,23.7
+906,Delhi,1299,Delhi,North,28.61,77.21,17.7
+907,Mumbai,1551,Maharashtra,West,19.08,72.88,23.7
+908,Chennai,890,Tamil Nadu,South,13.08,80.27,28.8
+909,Mumbai,279,Maharashtra,West,19.08,72.88,23.7
+910,Chennai,4706,Tamil Nadu,South,13.08,80.27,28.8
+911,Kolkata,464,West Bengal,East,22.57,88.36,22.4
+912,Chennai,4451,Tamil Nadu,South,13.08,80.27,28.8
+913,Mumbai,115,Maharashtra,West,19.08,72.88,23.7
+914,Kolkata,3909,West Bengal,East,22.57,88.36,22.4
+915,Delhi,1709,Delhi,North,28.61,77.21,17.7
+916,Mumbai,2636,Maharashtra,West,19.08,72.88,23.7
+917,Delhi,1482,Delhi,North,28.61,77.21,17.7
+918,Kolkata,2503,West Bengal,East,22.57,88.36,22.4
+919,Mumbai,2312,Maharashtra,West,19.08,72.88,23.7
+920,Delhi,2695,Delhi,North,28.61,77.21,17.7
+921,Kolkata,2027,West Bengal,East,22.57,88.36,22.4
+922,Delhi,2729,Delhi,North,28.61,77.21,17.7
+923,Mumbai,4144,Maharashtra,West,19.08,72.88,23.7
+924,Chennai,2229,Tamil Nadu,South,13.08,80.27,28.8
+925,Chennai,1870,Tamil Nadu,South,13.08,80.27,28.8
+926,Kolkata,745,West Bengal,East,22.57,88.36,22.4
+927,Delhi,1862,Delhi,North,28.61,77.21,17.7
+928,Mumbai,715,Maharashtra,West,19.08,72.88,23.7
+929,Mumbai,994,Maharashtra,West,19.08,72.88,23.7
+930,Delhi,4766,Delhi,North,28.61,77.21,17.7
+931,Delhi,538,Delhi,North,28.61,77.21,17.7
+932,Delhi,2461,Delhi,North,28.61,77.21,17.7
+933,Mumbai,4188,Maharashtra,West,19.08,72.88,23.7
+934,Delhi,4770,Delhi,North,28.61,77.21,17.7
+935,Mumbai,818,Maharashtra,West,19.08,72.88,23.7
+936,Kolkata,901,West Bengal,East,22.57,88.36,22.4
+937,Chennai,1925,Tamil Nadu,South,13.08,80.27,28.8
+938,Chennai,2816,Tamil Nadu,South,13.08,80.27,28.8
+939,Mumbai,4803,Maharashtra,West,19.08,72.88,23.7
+940,Delhi,1117,Delhi,North,28.61,77.21,17.7
+941,Delhi,905,Delhi,North,28.61,77.21,17.7
+942,Mumbai,1340,Maharashtra,West,19.08,72.88,23.7
+943,Kolkata,4384,West Bengal,East,22.57,88.36,22.4
+944,Mumbai,247,Maharashtra,West,19.08,72.88,23.7
+945,Chennai,1962,Tamil Nadu,South,13.08,80.27,28.8
+946,Chennai,682,Tamil Nadu,South,13.08,80.27,28.8
+947,Kolkata,869,West Bengal,East,22.57,88.36,22.4
+948,Chennai,4592,Tamil Nadu,South,13.08,80.27,28.8
+949,Kolkata,108,West Bengal,East,22.57,88.36,22.4
+950,Mumbai,1675,Maharashtra,West,19.08,72.88,23.7
+951,Chennai,4585,Tamil Nadu,South,13.08,80.27,28.8
+952,Mumbai,3079,Maharashtra,West,19.08,72.88,23.7
+953,Delhi,451,Delhi,North,28.61,77.21,17.7
+954,Mumbai,2378,Maharashtra,West,19.08,72.88,23.7
+955,Kolkata,4857,West Bengal,East,22.57,88.36,22.4
+956,Delhi,2062,Delhi,North,28.61,77.21,17.7
+957,Mumbai,2690,Maharashtra,West,19.08,72.88,23.7
+958,Delhi,2706,Delhi,North,28.61,77.21,17.7
+959,Kolkata,3336,West Bengal,East,22.57,88.36,22.4
+960,Mumbai,1017,Maharashtra,West,19.08,72.88,23.7
+962,Mumbai,4944,Maharashtra,West,19.08,72.88,23.7
+963,Kolkata,798,West Bengal,East,22.57,88.36,22.4
+964,Chennai,4109,Tamil Nadu,South,13.08,80.27,28.8
+965,Kolkata,4102,West Bengal,East,22.57,88.36,22.4
+966,Delhi,3733,Delhi,North,28.61,77.21,17.7
+967,Delhi,1917,Delhi,North,28.61,77.21,17.7
+968,Mumbai,2396,Maharashtra,West,19.08,72.88,23.7
+969,Kolkata,4212,West Bengal,East,22.57,88.36,22.4
+970,Chennai,849,Tamil Nadu,South,13.08,80.27,28.8
+972,Mumbai,4611,Maharashtra,West,19.08,72.88,23.7
+973,Mumbai,3441,Maharashtra,West,19.08,72.88,23.7
+974,Mumbai,1772,Maharashtra,West,19.08,72.88,23.7
+975,Chennai,2839,Tamil Nadu,South,13.08,80.27,28.8
+976,Chennai,345,Tamil Nadu,South,13.08,80.27,28.8
+977,Chennai,4665,Tamil Nadu,South,13.08,80.27,28.8
+978,Delhi,1777,Delhi,North,28.61,77.21,17.7
+979,Mumbai,379,Maharashtra,West,19.08,72.88,23.7
+980,Delhi,3992,Delhi,North,28.61,77.21,17.7
+981,Delhi,3322,Delhi,North,28.61,77.21,17.7
+982,Delhi,3151,Delhi,North,28.61,77.21,17.7
+983,Delhi,365,Delhi,North,28.61,77.21,17.7
+984,Delhi,3779,Delhi,North,28.61,77.21,17.7
+985,Delhi,3222,Delhi,North,28.61,77.21,17.7
+986,Delhi,3988,Delhi,North,28.61,77.21,17.7
+987,Delhi,4153,Delhi,North,28.61,77.21,17.7
+988,Mumbai,1138,Maharashtra,West,19.08,72.88,23.7
+989,Chennai,1132,Tamil Nadu,South,13.08,80.27,28.8
+990,Kolkata,4626,West Bengal,East,22.57,88.36,22.4
+991,Mumbai,2702,Maharashtra,West,19.08,72.88,23.7
+992,Delhi,2246,Delhi,North,28.61,77.21,17.7
+993,Chennai,1507,Tamil Nadu,South,13.08,80.27,28.8
+994,Mumbai,3231,Maharashtra,West,19.08,72.88,23.7
+995,Delhi,3794,Delhi,North,28.61,77.21,17.7
+996,Delhi,111,Delhi,North,28.61,77.21,17.7
+997,Delhi,2807,Delhi,North,28.61,77.21,17.7
+998,Mumbai,4967,Maharashtra,West,19.08,72.88,23.7
+999,Kolkata,1475,West Bengal,East,22.57,88.36,22.4
+1000,Delhi,1476,Delhi,North,28.61,77.21,17.7
